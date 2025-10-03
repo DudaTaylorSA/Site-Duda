@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agradecimento pelo Cadastro</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(to right, #4A90E2, #50E3C2);
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        .thank-you-container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            width: 400px;
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        button {
+            padding: 12px;
+            background-color: #4A90E2;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #357ABD;
+        }
+    </style>
+</head>
+<body>
+    <div class="thank-you-container">
+        <h1>Obrigado pelo seu Cadastro!</h1>
+        <p>Seu cadastro está em análise. Em breve, você receberá uma notificação sobre a sua aprovação.</p>
+        <p>Agradecemos pelo seu interesse e paciência!</p>
+
+        <button type="button" onclick="window.location.href='login.html'">Voltar para a Página Inicial</button>
+    </div>
+</body>
+</html>

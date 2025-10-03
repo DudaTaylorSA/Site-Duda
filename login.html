@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"> <!-- Define o conjunto de caracteres como UTF-8, permitindo caracteres especiais -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Configura a tela para se adaptar em dispositivos móveis -->
+    <title>Tela de Login</title> <!-- Título exibido na aba do navegador -->
+    <style>
+        body {
+            margin: 0; /* Remove margens externas da página */
+            height: 100vh; /* Define a altura da tela como 100% da altura da janela de visualização */
+            display: flex; /* Utiliza Flexbox para centralizar o conteúdo */
+            justify-content: center; /* Centraliza horizontalmente o conteúdo */
+            align-items: center; /* Centraliza verticalmente o conteúdo */
+            background: linear-gradient(to right, #4A90E2, #50E3C2); /* Define um gradiente de fundo */
+            color: white; /* Define a cor do texto como branca */
+            font-family: Arial, sans-serif; /* Define a fonte padrão */
+        }
+        .login-container, button {
+            background: rgba(255, 255, 255, 0.1); /* Fundo translúcido para o contêiner */
+            padding: 20px; /* Espaçamento interno do contêiner */
+            border-radius: 20px; /* Borda arredondada do contêiner */
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5); /* Sombra do contêiner para dar profundidade */
+            text-align: center; /* Centraliza o conteúdo dentro do contêiner */
+            width: 500px; /* Define a largura do contêiner */
+            border-radius: 50px;
+        }
+        h1 {
+            margin-bottom: 25px; /* Espaçamento abaixo do título */
+        }
+        input {
+            width: calc(100% - 20px); /* Define a largura dos campos para manter alinhamento com padding */
+            padding: 12px; /* Espaçamento interno dos campos de entrada */
+            margin: 12px 0; /* Espaçamento entre os campos */
+            border: none; /* Remove borda padrão */
+            border-radius: 5px; /* Borda arredondada dos campos */
+            font-size: 16px; /* Tamanho da fonte nos campos de entrada */
+        }
+        button {
+            width: 100%; /* Define a largura do botão para ocupar toda a linha */
+            padding: 12px; /* Espaçamento interno do botão */
+            background-color: #4A90E2; /* Cor de fundo do botão */
+            border: none; /* Remove borda padrão do botão */
+            border-radius: 5px; /* Borda arredondada do botão */
+            color: white; /* Cor do texto do botão */
+            font-size: 18px; /* Tamanho da fonte do botão */
+            cursor: pointer; /* Altera o cursor para indicar que é clicável */
+        }
+        button, input {
+            border-radius: 25px;
+        }
+        button:hover {
+            background-color: #357ABD; /* Cor do botão ao passar o mouse */
+        }
+        .links {
+            margin-top: 20px; /* Espaçamento acima dos links */
+            display: flex; /* Utiliza Flexbox para organizar os links */
+            justify-content: space-between; /* Distribui os links igualmente */
+        }
+        .links a {
+            color: white; /* Define a cor dos links */
+            text-decoration: none; /* Remove o sublinhado padrão dos links */
+            font-size: 16px; /* Tamanho da fonte dos links */
+        }
+        .links a:hover {
+            text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container"> <!-- Contêiner principal para o formulário de login -->
+        <h1>Login</h1> <!-- Título da página de login -->
+        <input type="text" placeholder="Usuário" required> <!-- Campo de entrada para o nome de usuário -->
+        <input type="password" placeholder="Senha" required style="width: calc(100% - 20px);"> <!-- Campo de entrada para a senha -->
+        <button type="submit">Entrar</button> <!-- Botão de envio para login -->
+        <div class="links"> <!-- Contêiner para os links adicionais -->
+            <a href="registro.html">Cadastrar</a> <!-- Link para a página de registro -->
+            <a href="redefinir.html">Esqueci minha senha</a> <!-- Link para recuperação de senha -->
+        </div>
+    </div>
+</body>
+</html>
